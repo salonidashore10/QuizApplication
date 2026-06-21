@@ -1,0 +1,352 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+}
+
+body{
+    min-height: 100vh;
+    padding: 15px;
+    flex-direction: column;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: gray;
+}
+
+.boxes{
+    padding: 20px;
+    border-radius: 8px;
+    gap: 30px;
+    flex-direction: column;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    min-height: 300px;
+    overflow-x: hidden;
+    overflow-y: auto;
+
+    /* max-width: 70%;
+    min-width: 550px; */
+
+    width: 90%;
+    max-width: 900px;
+    min-width: auto;
+
+    background-color: white;
+    box-shadow: 5px 5px 10px black , 5px 5px 10px rgb(2, 109, 249);
+}
+
+#instructions{
+    border-radius: 8px;
+    padding: 10px;
+    list-style-type: decimal;
+    margin-top: 20px;
+    margin-left: 5px;
+    background-color: rgb(249, 246, 246);
+    /* min-height: 200px;
+    overflow-y: auto; */
+
+    height: 300px;      /* fixed height */
+    overflow-y: scroll; /* always show vertical scrollbar */
+    overflow-x: hidden;
+
+
+    /* max-width: 70%;
+    min-width: 500px; */
+
+    width: 95%;
+    max-width: 650px;
+    min-width: auto;
+
+}
+
+#instructions ol{
+    list-style-type: decimal !important;
+    padding-left: 30px;
+}
+
+#instructions li{
+    
+    display: list-item;
+    line-height: 30px;
+}
+
+#nextBtn{
+    margin-top: 20px;
+    width: 100px;
+    padding: 8px;
+}
+
+.btn{
+    background: linear-gradient(155deg, rgb(97, 170, 253),rgb(1, 24, 95));
+    color: white;
+    font-weight: bold;
+    padding: 8px;
+    border-color: transparent;
+    border-radius: 4px;
+    width: 100px;
+}
+
+.btn:hover{
+    background: linear-gradient(155deg, rgb(97, 253, 97),rgb(1, 24, 95));
+}
+
+
+#second{
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    display: none;
+}
+
+#third{
+
+    width: 100%;
+    max-width: 800px;
+
+    /* display: flex;
+    justify-content: center; */
+    text-align: center;
+    /* align-items: center; */
+    display: none;
+}
+
+#third ul{
+
+    width: 100%;
+
+    margin-top: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+#third li{
+    font-weight: bold;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    list-style: none;
+    line-height: 80px;
+    height: 50px;
+
+    /* width: 350px; */
+
+    width: 80%;
+    max-width: 500px;
+    margin: 10px auto;
+
+    border-radius: 20px;
+    background-color: rgb(194, 153, 99);
+}
+
+#third li:hover{
+    background-color: aquamarine;
+}
+
+#fourth{
+    display: none;
+    /* width: 200px; */
+    width: 100%;
+    max-width: 700px;
+}
+#ques{
+    border-radius: 8px;
+    margin-left: 25px;
+    min-height: 80px;
+    padding: 10px;
+    width: 90%;
+
+    max-width: 650px;
+
+    background-color: rgb(28, 44, 125);
+    color: white;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#prevQuesBtn{
+    width: 140px;
+}
+#nextQuesBtn{
+    width: 140px;
+}
+#btns{
+    /* gap: 240px; */
+
+    justify-content: space-between;
+    width: 100%;
+    gap: 20px;
+
+    display: flex;
+}
+.optionBtn{
+    background-color: rgb(176, 176, 199);
+    height: 60px;
+    /* width: 70%; */
+    width: 90%;
+    max-width: 500px;
+    margin-top: 20px;
+    border-radius: 30px;
+    font-weight: bold;
+    border-width: 1px;
+}
+.optionBtn:hover{
+    background-color: rgb(252, 188, 86);
+    border-width: 2px;
+}
+
+#submit{
+    display: none;
+}
+
+.submitButton{
+    background-color: #d7ffe0;
+    border-radius: 10px;
+    font-weight: bold;
+    font-size: larger;
+    padding: 60px;
+    flex-direction: column;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    min-height: 200px;
+
+    /* max-width: 55%;
+    min-width: 410px; */
+}
+
+.submitButton button{
+    font-weight: bold;
+    border-radius: 7px;
+    color: white;
+    background-color: rgb(138, 43, 226);
+    width: 60px;
+    padding: 5px;
+    margin-top: 20px;
+    margin-bottom: -15px;
+}
+
+.submitButton button:hover{
+    background-color: yellow;
+    color: red;
+}
+
+.checkScore{
+    box-shadow: 5px 5px 5px black , 5px 5px 10px rgb(0, 123, 255);
+    background-color: #353635;
+    border-radius: 10px;
+    font-weight: bold;
+    font-size: x-large;
+    padding: 60px;
+    flex-direction: column;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    min-height: 200px;
+
+    /* max-width: 55%;
+    min-width: 410px; */
+}
+
+.checkScore h2{
+    color: rgb(0, 123, 255);
+}
+.checkScore h4{
+    color: rgb(255, 154, 71);
+}
+.checkScore h3{
+    color: rgb(255, 0, 140);
+}
+
+.checkScore button{
+    margin-top: 10px;
+    color: white;
+    border-radius: 5px;
+    border-color: transparent;
+    font-weight: bold;
+    background: linear-gradient(155deg, rgb(8, 156, 242),rgb(3, 3, 80));
+    padding: 8px;
+    /* width: 100px; */
+}
+
+.checkScore button:hover{
+    background: linear-gradient(155deg, rgb(97, 253, 97),rgb(1, 24, 95));
+}
+
+.submitButton , .checkScore{
+    width: 90%;
+    max-width: 600px;
+    min-width: auto;
+}
+
+@media screen and (max-width: 768px){
+
+    .boxes{
+        width: 95%;
+        min-width: auto;
+        padding: 10px;
+    }
+
+    #instructions{
+        width: 100%;
+        min-width: auto;
+        font-size: 14px;
+    }
+
+    #ques{
+        width: 100%;
+        margin-left: 0;
+        font-size: 14px;
+    }
+
+    .optionBtn{
+        width: 95%;
+        font-size: 14px;
+    }
+
+    #btns{
+        flex-direction: column;
+        gap: 15px;
+        align-items: center;
+    }
+
+    #prevQuesBtn,
+    #nextQuesBtn{
+        width: 90%;
+    }
+
+    #third li{
+        width: 95%;
+        font-size: 14px;
+    }
+
+    .submitButton,
+    .checkScore{
+        width: 95%;
+        min-width: auto;
+        padding: 20px;
+        font-size: 16px;
+    }
+
+    h1{
+        font-size: 24px;
+    }
+
+    h2{
+        font-size: 20px;
+    }
+}
