@@ -10,13 +10,14 @@ html,body{
 }
 
 body{
+    background-image: url("img/image.png");
+    background-size: cover;
     min-height: 100vh;
     padding: 15px;
     flex-direction: column;
     display: flex;
     justify-content: center;
     align-items: center;
-    background-color: gray;
 }
 
 .boxes{
@@ -29,18 +30,15 @@ body{
     align-items: center;
     text-align: center;
     min-height: 300px;
-    overflow-x: hidden;
-    overflow-y: auto;
-
-    /* max-width: 70%;
-    min-width: 550px; */
+    /* overflow-x: hidden;
+    overflow-y: auto; */
 
     width: 90%;
     max-width: 900px;
-    min-width: auto;
+    color: white;
 
-    background-color: white;
-    box-shadow: 5px 5px 10px black , 5px 5px 10px rgb(2, 109, 249);
+    background-color: rgb(63, 63, 63);
+    box-shadow: 5px 5px 15px rgb(132, 2, 2) , 8px 8px 10px rgb(249, 224, 2);
 }
 
 #instructions{
@@ -49,7 +47,7 @@ body{
     list-style-type: decimal;
     margin-top: 20px;
     margin-left: 5px;
-    background-color: rgb(249, 246, 246);
+    background-color: rgb(94, 93, 93);
     /* min-height: 200px;
     overflow-y: auto; */
 
@@ -108,21 +106,15 @@ body{
 }
 
 #third{
-
+    padding: 30px;
     width: 100%;
-    max-width: 800px;
-
-    /* display: flex;
-    justify-content: center; */
+    min-width: 500px;
     text-align: center;
-    /* align-items: center; */
     display: none;
 }
 
 #third ul{
-
     width: 100%;
-
     margin-top: 40px;
     display: flex;
     justify-content: center;
@@ -152,23 +144,22 @@ body{
 
 #third li:hover{
     background-color: aquamarine;
+    color: black;
 }
 
 #fourth{
     display: none;
-    /* width: 200px; */
-    width: 100%;
-    max-width: 700px;
+    width: 600px;
+    /* width: 100%;
+    max-width: 700px; */
+    
 }
 #ques{
     border-radius: 8px;
-    margin-left: 25px;
     min-height: 80px;
     padding: 10px;
-    width: 90%;
-
-    max-width: 650px;
-
+    width: 100%;
+    max-width: 900px;
     background-color: rgb(28, 44, 125);
     color: white;
     font-weight: bold;
@@ -212,7 +203,10 @@ body{
 }
 
 .submitButton{
-    background-color: #d7ffe0;
+    background-color: #7950f4b1;
+    border-color: black;
+    border-width: 3px;
+    border-style: solid;
     border-radius: 10px;
     font-weight: bold;
     font-size: larger;
@@ -223,18 +217,16 @@ body{
     align-items: center;
     text-align: center;
     min-height: 200px;
-
-    /* max-width: 55%;
-    min-width: 410px; */
+    box-shadow: 2px 2px 10px rgb(252, 52, 2),10px 10px 10px black;
 }
 
 .submitButton button{
-    font-weight: bold;
+    font-weight: bolder;
     border-radius: 7px;
     color: white;
-    background-color: rgb(138, 43, 226);
-    width: 60px;
-    padding: 5px;
+    background-color: rgb(226, 76, 43);
+    width: 70px;
+    padding: 10px;
     margin-top: 20px;
     margin-bottom: -15px;
 }
@@ -245,12 +237,13 @@ body{
 }
 
 .checkScore{
-    box-shadow: 5px 5px 5px black , 5px 5px 10px rgb(0, 123, 255);
+    color: rgba(255, 255, 255, 0.718);
+    box-shadow: 5px 5px 5px black , 8px 8px 15px rgb(0, 123, 255);
     background-color: #353635;
     border-radius: 10px;
     font-weight: bold;
     font-size: x-large;
-    padding: 60px;
+    padding: 50px;
     flex-direction: column;
     display: flex;
     justify-content: center;
@@ -273,13 +266,13 @@ body{
 }
 
 .checkScore button{
-    margin-top: 10px;
+    margin-top: 20px;
     color: white;
     border-radius: 5px;
     border-color: transparent;
-    font-weight: bold;
+    font-weight: bolder;
     background: linear-gradient(155deg, rgb(8, 156, 242),rgb(3, 3, 80));
-    padding: 8px;
+    padding: 12px;
     /* width: 100px; */
 }
 
@@ -292,7 +285,7 @@ body{
     max-width: 600px;
     min-width: auto;
 }
-
+/* 
 @media screen and (max-width: 768px){
 
     .boxes{
@@ -348,5 +341,89 @@ body{
 
     h2{
         font-size: 20px;
+    }
+} */
+
+@media screen and (max-width:768px){
+
+    .boxes{
+    padding: 20px;
+    border-radius: 8px;
+    gap: 30px;
+    flex-direction: column;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    min-height: 300px;
+    overflow-x: hidden;
+    overflow-y: auto;
+
+    /* max-width: 70%;
+    min-width: 550px; */
+
+    width: 90%;
+    max-width: 900px;
+    min-width: auto;
+
+    background-color: white;
+    box-shadow: 5px 5px 10px black , 5px 5px 10px rgb(2, 109, 249);
+    }
+
+    #box{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+    }
+
+    #fourth{
+        width:100%;
+        min-height:100vh;
+        max-width:none;
+
+        border-radius:0;
+        box-shadow:none;
+
+        padding:20px 15px;
+    }
+
+    #ques{
+        width:100%;
+        font-size:16px;
+    }
+
+    .optionBtn{
+        width:100%;
+        max-width:none;
+        height:60px;
+    }
+
+    #btns{
+        width:100%;
+        flex-direction:row;
+        justify-content:space-between;
+    }
+
+    #prevQuesBtn,
+    #nextQuesBtn{
+        width:140px;
+    }
+
+    #third{
+        min-width: 200px;
+    }
+
+    #third li{
+        width: 95%;
+        font-size: 14px;
+    }
+
+    .submitButton,
+    .checkScore{
+        width: 95%;
+        min-width: auto;
+        padding: 20px;
+        font-size: 16px;
     }
 }
